@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0414-third-maximum-number](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [1207-unique-number-of-occurrences](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
+| [1929-concatenation-of-array](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -61,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0409-longest-palindrome) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
