@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0202-happy-number](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0202-happy-number) |
 | [0367-valid-perfect-square](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0367-valid-perfect-square) |
+| [3894-traffic-signal-color](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0409-longest-palindrome](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0409-longest-palindrome) |
+| [3894-traffic-signal-color](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
