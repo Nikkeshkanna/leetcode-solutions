@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0066-plus-one](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0066-plus-one) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0414-third-maximum-number](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0007-reverse-integer) |
+| [0066-plus-one](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0202-happy-number) |
 | [0367-valid-perfect-square](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [3894-traffic-signal-color](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/3894-traffic-signal-color) |
