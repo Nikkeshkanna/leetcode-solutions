@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [1207-unique-number-of-occurrences](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3731-find-missing-elements](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0409-longest-palindrome](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/0409-longest-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/Nikkeshkanna/leetcode-solutions/tree/master/3110-score-of-a-string) |
